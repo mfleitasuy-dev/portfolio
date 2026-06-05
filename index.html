@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Michael Fleitas — Especialista Backend Senior | Core Bancario & GeneXus</title>
+  <meta name="description" content="Analista de Sistemas y Especialista Backend Senior en core bancario. Modernizo sistemas financieros y proceso millones de transferencias con GeneXus. Disponible para consultoría freelance remota." />
+  <meta name="author" content="Michael Fleitas" />
+  <meta name="theme-color" content="#0047AB" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Michael Fleitas — Especialista Backend Senior | Core Bancario & GeneXus" />
+  <meta property="og:description" content="Modernizo sistemas core financieros con GeneXus. 1.000.000 de transferencias diarias con 99,99% de éxito." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Michael Fleitas — Especialista Backend Senior" />
+  <meta name="twitter:description" content="Core bancario & GeneXus. 1M transferencias/día · 99,99% de éxito." />
+  <meta name="twitter:image" content="assets/profile.jpg" />
+
+  <!-- Favicon SVG inline (monograma MF en cobalto) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230047AB'/%3E%3Ctext x='50' y='68' font-family='Arial,sans-serif' font-size='52' font-weight='700' fill='white' text-anchor='middle'%3EMF%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Salto a contenido para accesibilidad por teclado -->
+  <a class="skip-link" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+  <div class="layout">
+    <!-- ===================== SIDEBAR FIJA ===================== -->
+    <header class="sidebar">
+      <div class="sidebar__inner">
+        <div class="intro">
+          <img class="avatar" src="assets/profile.jpg" alt="Foto de perfil de Michael Fleitas" width="96" height="96" loading="lazy" />
+          <h1 class="name">Michael Fleitas</h1>
+          <p class="role" data-es="Analista de Sistemas · Especialista Backend Senior"
+                           data-en="Systems Analyst · Senior Backend Specialist">Analista de Sistemas · Especialista Backend Senior</p>
+          <p class="tagline"
+             data-es="Modernizo sistemas core financieros con soluciones escalables y seguras en GeneXus."
+             data-en="I modernize core financial systems with scalable, secure GeneXus solutions.">Modernizo sistemas core financieros con soluciones escalables y seguras en GeneXus.</p>
+        </div>
+
+        <!-- Navegación interna -->
+        <nav class="nav" aria-label="Secciones del sitio">
+          <ul>
+            <li><a href="#about"      data-es="Sobre mí"   data-en="About">Sobre mí</a></li>
+            <li><a href="#skills"     data-es="Skills"     data-en="Skills">Skills</a></li>
+            <li><a href="#experience" data-es="Experiencia" data-en="Experience">Experiencia</a></li>
+            <li><a href="#education"  data-es="Formación"  data-en="Education">Formación</a></li>
+            <li><a href="#projects"   data-es="Proyectos"  data-en="Projects">Proyectos</a></li>
+            <li><a href="#contact"    data-es="Contacto"   data-en="Contact">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <!-- Links + controles -->
+        <div class="sidebar__footer">
+          <ul class="socials" aria-label="Enlaces de contacto">
+            <li>
+              <a href="mailto:mfleitasuy@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/michael-fleitas" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.27c-.97 0-1.75-.79-1.75-1.76s.78-1.75 1.75-1.75 1.75.79 1.75 1.75-.78 1.76-1.75 1.76zm13.5 12.27h-3v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96v5.7h-3v-11h2.88v1.5h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59v6.47z"/></svg>
+              </a>
+            </li>
+          </ul>
+
+          <div class="controls">
+            <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Cambiar tema claro/oscuro" title="Tema">
+              <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            </button>
+            <button id="lang-toggle" class="ctrl-btn ctrl-btn--text" type="button" aria-label="Cambiar idioma">
+              <span class="lang-label">EN</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===================== CONTENIDO ===================== -->
+    <main id="main" class="content">
+
+      <!-- Hero -->
+      <section class="hero reveal" aria-labelledby="hero-title">
+        <h2 id="hero-title" class="hero__title"
+            data-es="Construyo el core bancario que mueve millones de transacciones."
+            data-en="I build the banking core that moves millions of transactions.">Construyo el core bancario que mueve millones de transacciones.</h2>
+        <p class="hero__lead"
+           data-es="Especialista Backend Senior con +4 años en el sector financiero. Diseño integraciones, procesos críticos y módulos de transferencias confiables sobre GeneXus."
+           data-en="Senior Backend Specialist with 4+ years in the financial sector. I design integrations, critical processes and reliable transfer modules on GeneXus.">Especialista Backend Senior con +4 años en el sector financiero. Diseño integraciones, procesos críticos y módulos de transferencias confiables sobre GeneXus.</p>
+
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num">1M+</span>
+            <span class="stat__label" data-es="transferencias por día" data-en="transfers per day">transferencias por día</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">99,99%</span>
+            <span class="stat__label" data-es="éxito en operaciones" data-en="operation success rate">éxito en operaciones</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">+4</span>
+            <span class="stat__label" data-es="años en banca" data-en="years in banking">años en banca</span>
+          </div>
+        </div>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#contact" data-es="Trabajemos juntos" data-en="Let's work together">Trabajemos juntos</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/michael-fleitas" target="_blank" rel="noopener noreferrer" data-es="Ver LinkedIn" data-en="View LinkedIn">Ver LinkedIn</a>
+        </div>
+      </section>
+
+      <!-- Sobre mí -->
+      <section id="about" class="section reveal" aria-labelledby="about-title">
+        <h3 class="section__title" id="about-title"><span class="section__num">01.</span><span data-es="Sobre mí" data-en="About">Sobre mí</span></h3>
+        <div class="prose">
+          <p data-es="Soy Analista de Sistemas especializado en el sector bancario: core bancario y transferencias en línea. En estos años aprendí que el mejor código nace de entender el negocio, no solo la tecnología."
+             data-en="I'm a Systems Analyst specialized in banking: core systems and online transfers. Over these years I've learned that the best code comes from understanding the business, not just the technology.">Soy Analista de Sistemas especializado en el sector bancario: core bancario y transferencias en línea. En estos años aprendí que el mejor código nace de entender el negocio, no solo la tecnología.</p>
+          <p data-es="Conozco a fondo las reglas de negocio bancarias y contables, lo que reduce la fricción entre el área funcional y TI. Traduzco problemas técnicos complejos a un lenguaje claro para directores y stakeholders no técnicos, y lidero equipos backend en proyectos críticos de misión."
+             data-en="I have deep knowledge of banking and accounting business rules, which reduces friction between the functional and IT areas. I translate complex technical problems into clear language for directors and non-technical stakeholders, and I lead backend teams on mission-critical projects.">Conozco a fondo las reglas de negocio bancarias y contables, lo que reduce la fricción entre el área funcional y TI. Traduzco problemas técnicos complejos a un lenguaje claro para directores y stakeholders no técnicos, y lidero equipos backend en proyectos críticos de misión.</p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section reveal" aria-labelledby="skills-title">
+        <h3 class="section__title" id="skills-title"><span class="section__num">02.</span><span data-es="Skills" data-en="Skills">Skills</span></h3>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h4 data-es="Banca & Core" data-en="Banking & Core">Banca & Core</h4>
+            <ul>
+              <li data-es="Core bancario" data-en="Banking core">Core bancario</li>
+              <li data-es="Transferencias en línea" data-en="Online transfers">Transferencias en línea</li>
+              <li data-es="Reglas de negocio y contables" data-en="Business & accounting rules">Reglas de negocio y contables</li>
+              <li data-es="Normativa del banco central" data-en="Central bank regulation">Normativa del banco central</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h4>GeneXus</h4>
+            <ul>
+              <li data-es="Versiones v8 / v9 / v16 / v18" data-en="Versions v8 / v9 / v16 / v18">Versiones v8 / v9 / v16 / v18</li>
+              <li data-es="Generadores Java y C#" data-en="Java & C# generators">Generadores Java y C#</li>
+              <li data-es="Procedimientos y SDTs" data-en="Procedures & SDTs">Procedimientos y SDTs</li>
+              <li data-es="Transacciones y patrones" data-en="Transactions & patterns">Transacciones y patrones</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h4 data-es="Integraciones & Datos" data-en="Integrations & Data">Integraciones & Datos</h4>
+            <ul>
+              <li data-es="APIs REST y SOAP" data-en="REST & SOAP APIs">APIs REST y SOAP</li>
+              <li>SQL Server · Oracle</li>
+              <li>DB2 AS/400</li>
+              <li data-es="Integración de sistemas legacy" data-en="Legacy system integration">Integración de sistemas legacy</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h4 data-es="Liderazgo & Soft skills" data-en="Leadership & Soft skills">Liderazgo & Soft skills</h4>
+            <ul>
+              <li data-es="Liderazgo técnico (Tech Lead)" data-en="Technical leadership (Tech Lead)">Liderazgo técnico (Tech Lead)</li>
+              <li data-es="Comunicación con directivos" data-en="Executive communication">Comunicación con directivos</li>
+              <li data-es="Puente funcional ↔ TI" data-en="Functional ↔ IT bridge">Puente funcional ↔ TI</li>
+              <li data-es="Arquitectura y seguridad" data-en="Architecture & security">Arquitectura y seguridad</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experiencia -->
+      <section id="experience" class="section reveal" aria-labelledby="exp-title">
+        <h3 class="section__title" id="exp-title"><span class="section__num">03.</span><span data-es="Experiencia" data-en="Experience">Experiencia</span></h3>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <div class="timeline__period" data-es="Ago 2022 — Presente" data-en="Aug 2022 — Present">Ago 2022 — Presente</div>
+            <div class="timeline__body">
+              <h4 class="timeline__role">Especialista Backend Senior · <span class="timeline__company">Bantoal</span></h4>
+              <ul>
+                <li data-es="Tech Lead del equipo backend en el módulo de transferencias en línea, definiendo la arquitectura de datos y la seguridad de las transacciones."
+                    data-en="Backend Tech Lead on the online transfers module, defining the data architecture and transaction security.">Tech Lead del equipo backend en el módulo de transferencias en línea, definiendo la arquitectura de datos y la seguridad de las transacciones.</li>
+                <li data-es="Desarrollo de procesos críticos sobre GeneXus (generadores Java y C#) con integración a sistemas legacy DB2 AS/400."
+                    data-en="Development of critical processes on GeneXus (Java & C# generators) integrated with DB2 AS/400 legacy systems.">Desarrollo de procesos críticos sobre GeneXus (generadores Java y C#) con integración a sistemas legacy DB2 AS/400.</li>
+                <li data-es="Cumplimiento de la normativa del banco central y aseguramiento de la confiabilidad del cierre diario de operaciones."
+                    data-en="Compliance with central bank regulation and assurance of daily operation settlement reliability.">Cumplimiento de la normativa del banco central y aseguramiento de la confiabilidad del cierre diario de operaciones.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Formación -->
+      <section id="education" class="section reveal" aria-labelledby="edu-title">
+        <h3 class="section__title" id="edu-title"><span class="section__num">04.</span><span data-es="Formación" data-en="Education">Formación</span></h3>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <span class="edu-card__year">2016</span>
+            <h4 data-es="Analista de Sistemas" data-en="Systems Analyst">Analista de Sistemas</h4>
+            <p class="edu-card__inst">Instituto BIOS</p>
+          </article>
+          <article class="edu-card">
+            <span class="edu-card__year">2023</span>
+            <h4 data-es="Certificación: Analista Senior GeneXus v18" data-en="Certification: GeneXus v18 Senior Analyst">Certificación: Analista Senior GeneXus v18</h4>
+            <p class="edu-card__inst" data-es="GeneXus" data-en="GeneXus">GeneXus</p>
+          </article>
+          <article class="edu-card">
+            <span class="edu-card__year">★</span>
+            <h4 data-es="Idiomas" data-en="Languages">Idiomas</h4>
+            <p class="edu-card__inst" data-es="Español — Nativo" data-en="Spanish — Native">Español — Nativo</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <section id="projects" class="section reveal" aria-labelledby="proj-title">
+        <h3 class="section__title" id="proj-title"><span class="section__num">05.</span><span data-es="Proyectos" data-en="Projects">Proyectos</span></h3>
+        <article class="project-card project-card--featured">
+          <span class="project-card__flag" data-es="Proyecto destacado" data-en="Featured project">Proyecto destacado</span>
+          <h4 class="project-card__title"
+              data-es="Módulo de transferencias en línea para bancos de Paraguay"
+              data-en="Online transfers module for banks in Paraguay">Módulo de transferencias en línea para bancos de Paraguay</h4>
+
+          <div class="project-card__block">
+            <span class="project-card__k" data-es="Problema" data-en="Problem">Problema</span>
+            <p data-es="Construir desde cero el módulo completo para dar funcionamiento a la normativa exigida por el banco central."
+               data-en="Build the complete module from scratch to operationalize the regulation required by the central bank.">Construir desde cero el módulo completo para dar funcionamiento a la normativa exigida por el banco central.</p>
+          </div>
+          <div class="project-card__block">
+            <span class="project-card__k" data-es="Mi rol" data-en="My role">Mi rol</span>
+            <p data-es="Tech Lead del equipo backend: definí la arquitectura de datos y la seguridad de las transacciones."
+               data-en="Backend Tech Lead: I defined the data architecture and transaction security.">Tech Lead del equipo backend: definí la arquitectura de datos y la seguridad de las transacciones.</p>
+          </div>
+          <div class="project-card__block">
+            <span class="project-card__k" data-es="Impacto" data-en="Impact">Impacto</span>
+            <p data-es="Hoy se procesan ~1.000.000 de transferencias diarias con un 99,99% de éxito en el tratamiento de las operaciones."
+               data-en="Today ~1,000,000 transfers are processed daily with a 99.99% success rate in operation handling.">Hoy se procesan ~1.000.000 de transferencias diarias con un 99,99% de éxito en el tratamiento de las operaciones.</p>
+          </div>
+
+          <ul class="project-card__tags">
+            <li>GeneXus 9</li>
+            <li>GeneXus 16</li>
+            <li>DB2 AS/400</li>
+            <li>Java</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contact" class="section section--contact reveal" aria-labelledby="contact-title">
+        <h3 class="section__title section__title--center"><span class="section__num">06.</span><span id="contact-title" data-es="Contacto" data-en="Contact">Contacto</span></h3>
+        <p class="contact__lead"
+           data-es="¿Tenés un proyecto de core bancario, integraciones o GeneXus? Trabajo de forma 100% remota con equipos en zona horaria EST y Europa. Conversemos."
+           data-en="Got a banking core, integrations or GeneXus project? I work 100% remotely with teams across EST and Europe. Let's talk.">¿Tenés un proyecto de core bancario, integraciones o GeneXus? Trabajo de forma 100% remota con equipos en zona horaria EST y Europa. Conversemos.</p>
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:mfleitasuy@gmail.com" data-es="Enviar email" data-en="Send email">Enviar email</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/michael-fleitas" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <!-- CV: reemplazar href por la URL real del CV para activar el botón -->
+          <a class="btn btn--ghost is-disabled" href="#" aria-disabled="true" data-es="Descargar CV (próximamente)" data-en="Download CV (coming soon)">Descargar CV (próximamente)</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p data-es="Diseñado y desarrollado por Michael Fleitas · 2026"
+           data-en="Designed & built by Michael Fleitas · 2026">Diseñado y desarrollado por Michael Fleitas · 2026</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
